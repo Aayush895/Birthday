@@ -2,24 +2,19 @@ function BirthdayCard() {
   return (
     <div className="birthday-card">
       <h1 className="birthday-title">🎉 Happy Birthday 🎉</h1>
-      <p className="birthday-message">Jhalli Khusboo / Mehek 💖</p>
+      <p className="birthday-message">Junior NTR fan / Sleepy Woman 💖</p>
       <p className="birthday-text">
-        I know I know we haven't met and that we haven't talked for a long time
-        but I felt really sad when you said no one celebrated your birthday.
-        Kind of reminded me of Naruto. So this isn't much of a gift but I want
-        you to have this and I want you to always remember that there is at
-        least one person here who is really excited for your birthday and happy
-        for you. And please if not for anyone else then for me have a pastry or
-        cake.
-        <br />
-        <br />
-        I am really not good at expressing myself through words so yeah but
-        again a very very happy birthday and enjoy your day on 4th September.
-        Consider this an early and small birthday present from me.
-        <br />
-        <br />
-        <strong>PS:</strong> Hope this makes you feel special and I hope this
-        makes me “the Minato for your Kushina.” 💫
+        Hey pretty lady, a very very belated happy birthday to you. I hope you
+        enjoyed your day, stuffed your mouth with your favourite sweets and
+        chocolates, watched your favourite romantic movies and went crazy with
+        mahesh babu dreams and fantasies ❤️❤️❤️🥳🥳🥳🥳. I know I know I am a
+        hero, one in a million person, ultra best, world number 1, full of green
+        forest type boyfriend material in the world who sent this beautiful
+        present to you, no need to thank me for that, although, you surprising
+        me with a nice song while playing your guitar and asking me out on a
+        date is something I won't mind 😌. Anyway, on a serious note though hope
+        you had a great birthday and I didn't know what to give you as a present
+        so went ahead and made this.
       </p>
       <div className="sparkles">✨✨✨</div>
     </div>

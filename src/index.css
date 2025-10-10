@@ -66,13 +66,12 @@
 
 .birthday-card {
   position: relative;
-  /* Kushina as background */
   background: 
     linear-gradient(
       rgba(255, 255, 255, 0.85), 
       rgba(255, 255, 255, 0.85)
     ),
-    url('/public/images.webp'); /* 👈 your Kushina image */
+    url('/public/images.webp'); 
   background-size: cover;
   background-position: center;
 

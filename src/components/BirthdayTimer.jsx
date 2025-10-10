@@ -3,12 +3,12 @@ import { motion, AnimatePresence } from 'framer-motion'
 import BirthdayCard from './BirthdayCard'
 
 function BirthdayTimer() {
-  const [timer, setTimer] = useState(10)
-  const [khusbooBirthday, setKhusbooBirthday] = useState(false)
+  const [timer, setTimer] = useState(5)
+  const [deepikaBirthday, setDeepikaBirthday] = useState(false)
 
   useEffect(() => {
     if (timer === 0) {
-      setKhusbooBirthday(true)
+      setDeepikaBirthday(true)
       return
     }
 
@@ -22,7 +22,7 @@ function BirthdayTimer() {
   return (
     <div className="timer-container">
       <AnimatePresence>
-        {!khusbooBirthday && (
+        {!deepikaBirthday && (
           <motion.div
             key="timer"
             initial={{ opacity: 0, scale: 0.8 }}
@@ -35,7 +35,7 @@ function BirthdayTimer() {
           </motion.div>
         )}
 
-        {khusbooBirthday && (
+        {deepikaBirthday && (
           <motion.div
             key="birthday"
             initial={{ opacity: 0, y: 50 }}
